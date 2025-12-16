@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice to Text</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎙️ Voice to Text</h1>
+      <p>Powered by Tauri & Deepgram</p>
+
+      <div class="controls">
+        <button id="startBtn">Start Recording</button>
+        <button id="stopBtn" disabled>Stop Recording</button>
+        <button id="copyBtn" disabled>📋 Copy Text</button>
+      </div>
+
+      <div class="status" id="status">Ready</div>
+
+      <textarea id="transcript" readonly placeholder="Your speech will appear here..."></textarea>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
